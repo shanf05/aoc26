@@ -1,5 +1,6 @@
 file = open("./input")
 program = file.read().strip()
+file.close()
 sequence = "roygbv"     #len = 6
 curr_position = 'r'
 distance = 0
